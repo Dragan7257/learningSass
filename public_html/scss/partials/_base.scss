@@ -1,3 +1,5 @@
+$default-font: $rubik;
+
 img{
     max-width: 100%;
 }
@@ -11,11 +13,17 @@ a{
     text-decoration: none;
 }
 html{
-    font-size: 16px;
+    font-size: 10px;
 }
 .container{
     margin: 0 auto;
     width: 95%;
     max-width: 1200px;
+}
+body{
+    font-size: 1.6rem;
+    color: $white;
+    background-color: $light-gray;
+    font-family: $default-font;
 }
 
